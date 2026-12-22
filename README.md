@@ -1,15 +1,9 @@
-<a href="https://play.google.com/store/apps/details?id=com.dongbang.dongbangapp&hl=ko">
-  <img width="239" height="71" alt="GetItOnGooglePlay_Badge_Web_color_Korean" src="https://github.com/user-attachments/assets/728326ab-50fb-4b57-ba17-39f596c80df5" />
-</a>
-
-<a href="https://apps.apple.com/kr/app/%EB%8F%99%EB%B0%A9/id6757412340">
-  <img width="239" height="71" alt="Download_on_the_App_Store_Badge_KR_RGB_blk_100317" src="https://github.com/user-attachments/assets/3a7a4542-69f7-45ef-9bd6-f482c424077a" />
-</a>
+~~Google Play~~ · ~~App Store~~ (서비스 종료)
 
 ## 동방 - 대학 동아리 교류 플랫폼
 <img width="512" height="156" alt="logo" src="https://github.com/user-attachments/assets/72f3dc61-a8b1-4160-acfe-9f485bab8854" />
 
-## 🔍 어떤 서비스 인가요?
+## 🔍 어떤 서비스인가요?
 
 동방은 대학 동아리들이 활동을 공유하고, 다른 동아리와 자연스럽게 교류할 수 있도록 돕는 커뮤니티 플랫폼입니다.
 
@@ -23,7 +17,7 @@
 
 <summary><h3>소셜 로그인</h3></summary>
 
-> KAKAO, APPLE 계정을 이용해 로그인 할 수 있습니다.
+> KAKAO, APPLE 계정을 이용해 로그인할 수 있습니다.
 
 <table>
   <tr>
@@ -141,7 +135,7 @@
 
 <summary><h3>동아리 개설</h3></summary>
 
-> 교내, 엽합 동아리를 구분해서 개설할 수 있습니다.
+> 교내, 연합 동아리를 구분해서 개설할 수 있습니다.
 
 <table>
   <tr>
@@ -198,7 +192,7 @@
 
 <summary><h3>동아리 페이지</h3></summary>
 
-> 동아리 공지, 피드, 문의 등 동아리 관련 정보 및 활동을 볼 수있습니다.  
+> 동아리 공지, 피드, 문의 등 동아리 관련 정보 및 활동을 볼 수 있습니다.  
 > 동아리 관련 활동을 할 수 있습니다.
 
 <table>
@@ -251,7 +245,7 @@
 > 동아리 부원들끼리 채팅을 주고받을 수 있습니다.  
 > 마지막으로 읽은 위치부터 로딩됩니다.  
 > 메시지 검색 기능이 있습니다.  
-> 회장 및 임원은 채팅방을 비활성화 할 수 있습니다.
+> 회장 및 임원은 채팅방을 비활성화할 수 있습니다.
 
 <table>
   <tr>
